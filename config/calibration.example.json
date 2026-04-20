@@ -1,0 +1,5 @@
+{
+  "corners": [[30, 20], [1260, 20], [1260, 710], [20, 700]],
+  "output_size": [800, 600],
+  "_comment": "Paper boundary corners (top-left, top-right, bottom-right, bottom-left) in pixel coordinates."
+}

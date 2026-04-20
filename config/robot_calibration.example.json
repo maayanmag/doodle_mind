@@ -1,0 +1,9 @@
+{
+  "base_center": 1550,
+  "elbow_center": 1600,
+  "lift_up": 2100,
+  "lift_down": 2300,
+  "park_base": 700,
+  "park_elbow": 950,
+  "_comment": "Servo calibration values in microseconds. Run robot_calibrate.py to set these for your arm."
+}

@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Machine-specific calibration (use config/*.example.json as templates)
+config/alignment.json
+config/calibration.json
+config/robot_calibration.json
+
+# Runtime data
+captures/
+doodles/
+
+# Copilot
+.claude/
